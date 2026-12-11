@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,287 +6,2191 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#4b101c" />
   <meta name="description" content="You are warmly invited to the Nikah ceremony of Farhana and Sufail." />
+
   <title>Farhana &amp; Sufail | Wedding Invitation</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Cinzel:wght@600;700;800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
   <style>
-:root{--wine:#541421;--wine2:#7d2633;--gold:#b18a48;--ink:#4b1820;--cream:#fffaf2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:#eee4d9;color:var(--ink);font-family:'Cormorant Garamond',serif}
-button{font:inherit}/* ===== Cover (first page) ===== */
-.opening{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px 20px;background:url('nikah-theme.jpeg') center/cover no-repeat;transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
-.opening.closed{opacity:0;transform:scale(1.05);pointer-events:none}
-.opening h1{font-family:'Cinzel',serif;font-weight:800;font-size:clamp(20px,6.4vw,28px);line-height:1.2;margin:0;color:#664614;text-shadow:0 2px 5px rgba(255,255,255,.95),0 1px 3px rgba(102,70,20,.2)}
-.cover-label{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:3px;color:#2f3d35;margin:10px 0 20px;text-shadow:0 2px 4px rgba(255,255,255,.9)}
-.open-button{background:#fff;border:2px solid #664614;color:#664614;padding:14px 40px;font-family:'Cinzel',serif;font-size:14px;font-weight:700;letter-spacing:3px;cursor:pointer;border-radius:6px;margin-top:35px;box-shadow:0 4px 15px rgba(0,0,0,.1);animation:pulseBtn 2s infinite}
-@keyframes pulseBtn{0%,100%{box-shadow:0 4px 15px rgba(0,0,0,.1)}50%{box-shadow:0 6px 25px rgba(179,143,77,.3);transform:scale(1.04)}}
 
-/* ===== Music toggle ===== */
-.audio-control{position:fixed;top:20px;right:20px;z-index:10;width:40px;height:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;cursor:pointer;background:rgba(255,255,255,.95);border:1px solid #b38f4d;color:#664614;font-size:16px;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.1)}
-.audio-control[hidden]{display:none}
-.invitation{min-height:100vh;padding:28px 14px 45px;display:flex;justify-content:center;align-items:flex-start;background:radial-gradient(ellipse at center,#fffaf4 0%,#eadccd 100%)}.paper{position:relative;width:min(100%,690px);min-height:1100px;padding:42px clamp(20px,6vw,65px) 34px;text-align:center;overflow:hidden;background:linear-gradient(rgba(255,251,245,.88),rgba(255,251,245,.91)),url('nikah-theme.jpeg') center/cover fixed;border:1px solid #c6a66f;box-shadow:0 15px 55px rgba(65,22,23,.16)}.paper:before,.paper:after{content:"";position:absolute;inset:10px;border:1px solid rgba(177,138,72,.45);pointer-events:none}.paper:after{inset:16px;border-color:rgba(177,138,72,.2)}.paper>*{position:relative;z-index:1}.top-ornament,.bottom-ornament{color:var(--gold);font-size:24px;letter-spacing:.3em}.bismillah{font-size:clamp(24px,5vw,34px);color:#765126;margin:10px 0 12px}.intro{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#8c7047;margin:0}.welcome{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;font-style:italic;margin:26px 0 0}.event-title{font-family:'Cinzel',serif;font-weight:700;font-style:normal;letter-spacing:2px;font-size:clamp(22px,5.5vw,32px);margin:6px 0 4px;color:var(--wine)}.flourish{font-size:26px;color:var(--gold);margin:5px 0}.names{font-family:'Cinzel',serif;font-weight:800;font-size:clamp(32px,9vw,46px);letter-spacing:1px;line-height:1.15;margin:6px 0 0;color:var(--wine)}.names span{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:.5em;letter-spacing:0;margin:4px 0;color:var(--gold)}.signature span{font-family:'Playfair Display',serif;font-size:.55em;color:var(--gold)}.invite-copy{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:15px;letter-spacing:.5px;line-height:1.6;margin:16px 0 26px;color:#674a37}.reveal-section{margin:24px auto 25px;max-width:420px}.reveal-heading,.countdown-title{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;margin:0 0 3px}.reveal-help{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin:0 0 12px;color:#2f3d35}.scratch-wrap{height:140px;position:relative;border:1px solid #b18a48;border-radius:8px;overflow:hidden;background:#fff8ec}.scratch-message{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px}
-.details-text{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;line-height:1.7;color:#111a14;margin:0}.details-text strong{font-family:'Cinzel',serif;font-weight:700;color:#664614}
-.location-box{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px;padding:14px 16px;background:#fff;border:1.5px solid #b38f4d;border-radius:8px;color:#664614;text-decoration:none;font-family:'Cinzel',serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.06);transition:all .3s cubic-bezier(.25,1,.5,1);-webkit-tap-highlight-color:transparent}
-.location-box .pin{font-size:18px}.location-box small{display:block;font-family:'Montserrat',sans-serif;font-size:9px;font-weight:600;letter-spacing:1.5px;color:#2f3d35;margin-top:3px}
-.location-box:hover,.location-box:active{background:#664614;border-color:#664614;color:#fff;transform:translateY(-3px);box-shadow:0 6px 15px rgba(102,70,20,.25)}.location-box:hover small,.location-box:active small{color:#f3e6c8}#scratchCanvas,#receptionScratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.countdown-section{max-width:480px;margin:0 auto 24px}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.countdown div{background:var(--wine);color:#fff5e7;padding:11px 3px 8px;border-radius:5px}.countdown strong{display:block;font-family:'Playfair Display',serif;font-size:clamp(22px,5vw,30px);font-weight:400}.countdown span{font-family:Arial,sans-serif;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#e9d1aa}.closing{font-size:18px;font-style:italic;margin:20px 0 8px}.with-love{font-size:16px;margin:5px 0}.signature{font-family:'Great Vibes',cursive;font-size:54px;color:var(--wine);margin:0}.bottom-ornament{font-size:20px;margin:7px 0 12px}.calendar-button{border:1px solid var(--wine);background:var(--wine);color:#fff7e9;padding:10px 20px;border-radius:24px;cursor:pointer;font-size:14px;letter-spacing:.04em}.calendar-button:hover{background:#762536}.footer-note{font-size:14px;font-style:italic;color:#8b704e;margin:13px 0 0}
-@media(max-width:520px){.invitation{padding:0}.paper{min-height:100vh;padding:32px 22px 28px;border-left:0;border-right:0}.paper:before{inset:7px}.paper:after{inset:12px}.bismillah{margin-top:8px}.welcome{margin-top:20px}.invite-copy{font-size:14px}.details-text{font-size:13px}.location-box{font-size:12px}.countdown{gap:5px}.countdown div{padding:9px 1px 7px}.countdown span{font-size:8px}.closing{font-size:16px}.desktop-only{display:none}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-/* Marriage quote */
-.marriage-quote{max-width:480px;margin:28px auto 30px;padding:0 8px;text-align:center;color:var(--wine)}
-.marriage-quote blockquote{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(15px,4vw,18px);line-height:1.8;margin:10px 0}
-.quote-ornament{color:var(--gold);font-size:19px;letter-spacing:5px;display:flex;align-items:center;justify-content:center;gap:12px}
-.quote-ornament::before,.quote-ornament::after{content:'';height:1px;width:48px;background:var(--gold);opacity:.55}
-#scratchCanvas,#receptionScratchCanvas{transition:opacity .5s ease}
-  
-/* Elegant motion and reception */
-.reception{padding:22px 16px;border:1px solid #c6a66f;background:rgba(255,250,242,.72);box-shadow:inset 0 0 0 5px rgba(177,138,72,.08);border-radius:8px}
-.reception-intro{font-family:'Playfair Display',serif;font-style:italic;font-size:14px;line-height:1.6;color:#765126;margin:10px 0 16px}
-.reception-details{padding:12px 0;border-top:1px solid #d9c49e;border-bottom:1px solid #d9c49e}
-.marriage-quote,.footer-note{background:rgba(255,250,242,.7);backdrop-filter:blur(5px);border-radius:8px;padding:12px}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@keyframes royalReveal{from{opacity:0;transform:translateY(18px) scale(.96);letter-spacing:5px;filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
-@keyframes goldShine{0%,100%{background-position:100% 50%}50%{background-position:0% 50%}}
-@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@keyframes softGlow{0%,100%{box-shadow:0 2px 8px #66461412}50%{box-shadow:0 3px 16px #b18a4840}}
-@keyframes drift{0%{transform:translateY(0);opacity:0}20%,80%{opacity:.45}100%{transform:translateY(-110vh);opacity:0}}
-@keyframes tick{from{transform:translateY(3px);opacity:.6}to{transform:none;opacity:1}}
-.opening h1{animation:royalReveal 1.5s both}.cover-label{animation:rise 1s .4s both}
-.motion-ready .paper> .enter{opacity:0;transform:translateY(16px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.75,.25,1)}
-.motion-ready .paper> .enter.visible{opacity:1;transform:none}
-.motion-ready .names.visible{animation:royalReveal 1.7s both,goldShine 7s 1.7s infinite;background:linear-gradient(110deg,#541421 25%,#a87936 48%,#541421 72%);background-size:250% 100%;background-clip:text;-webkit-background-clip:text;color:transparent}
-.names span{color:var(--gold);-webkit-text-fill-color:var(--gold)}
-.flourish,.top-ornament,.bottom-ornament,.quote-ornament,.pin{animation:floatSoft 4s ease-in-out infinite}
-.location-box{animation:softGlow 4s ease-in-out infinite}.countdown strong.tick{animation:tick .35s ease-out}
-.particles{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}.particles i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#b18a48;box-shadow:0 0 7px #e5c47d;animation:drift 16s linear infinite}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.motion-ready .paper>.enter{opacity:1;transform:none}.particles{display:none}.motion-ready .names.visible{color:var(--wine);background:none}}
+    :root {
+      --wine: #541421;
+      --wine2: #7d2633;
+      --gold: #b18a48;
+      --ink: #4b1820;
+      --cream: #fffaf2;
+    }
 
-/* Cinematic opening and scroll choreography */
-body:not(.invitation-open){overflow:hidden}
-.opening{overflow:hidden;transition:opacity 1.15s ease,transform 1.15s cubic-bezier(.22,.61,.36,1)}
-.opening.closed{transform:scale(1.12);opacity:0}
-.opening::after{content:'';position:absolute;inset:-30%;pointer-events:none;background:linear-gradient(110deg,transparent 35%,rgba(255,235,185,.65) 50%,transparent 65%);transform:translateX(-110%);opacity:0}
-.opening.closed::after{animation:coverSweep .95s ease both}
-.opening.closed .open-button{animation:buttonPress .5s ease both}
-@keyframes coverSweep{0%{opacity:0;transform:translateX(-90%)}35%{opacity:1}100%{opacity:0;transform:translateX(90%)}}
-@keyframes buttonPress{0%{transform:scale(1)}35%{transform:scale(.92)}100%{transform:scale(1.04);opacity:0}}
-.invitation-open .paper{animation:paperArrival 1.25s .12s both}
-@keyframes paperArrival{from{opacity:.35;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
-.motion-ready .paper>.enter,.motion-ready .scroll-detail{opacity:0;translate:var(--enter-x,0px) 28px;transform:none;transition:opacity .85s ease,translate 1s cubic-bezier(.2,.75,.2,1);transition-delay:var(--delay,0ms)}
-.motion-ready .paper>.enter.visible,.motion-ready .scroll-detail.visible{opacity:1;translate:0 0}
-.motion-ready .names.visible{animation:royalReveal 1.6s .18s both,goldShine 7s 1.8s infinite}
-.name-part{display:inline-block;font-weight:inherit;color:var(--wine);animation:none}.motion-ready .names.visible .name-part{background:inherit;background-clip:text;-webkit-background-clip:text;color:transparent}
-.motion-ready .names.visible .name-part{animation:nameArrival 1.25s .35s both}
-.motion-ready .names.visible .name-part:last-child{animation-delay:.7s}
-@keyframes nameArrival{from{opacity:0;translate:0 16px;filter:blur(5px)}to{opacity:1;translate:0 0;filter:blur(0)}}
-.motion-ready .signature.visible{animation:signatureArrival 1.4s both}
-@keyframes signatureArrival{from{clip-path:inset(0 100% 0 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
-.parallax-text{position:relative;top:var(--scroll-shift,0px)}
-@media(prefers-reduced-motion:reduce){.motion-ready .paper>.enter,.motion-ready .scroll-detail{opacity:1;translate:none;transition:none!important}.parallax-text{top:0}.opening::after{display:none}}
+    * {
+      box-sizing: border-box;
+    }
 
-</style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #eee4d9;
+      color: var(--ink);
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    /* =====================================
+       OPENING COVER
+    ===================================== */
+
+    .opening {
+      position: fixed;
+      inset: 0;
+      z-index: 5;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      text-align: center;
+      padding: 28px 20px;
+
+      background: url('nikah-theme.jpeg') center/cover no-repeat;
+
+      overflow: hidden;
+
+      transition:
+        opacity 1.15s ease,
+        transform 1.15s cubic-bezier(.22,.61,.36,1);
+    }
+
+    .opening.closed {
+      opacity: 0;
+      transform: scale(1.12);
+      pointer-events: none;
+    }
+
+    .opening h1 {
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      font-size: clamp(20px, 6.4vw, 28px);
+      line-height: 1.2;
+
+      margin: 0;
+      color: #664614;
+
+      text-shadow:
+        0 2px 5px rgba(255,255,255,.95),
+        0 1px 3px rgba(102,70,20,.2);
+
+      animation: royalReveal 1.5s both;
+    }
+
+    .cover-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+
+      text-transform: uppercase;
+      letter-spacing: 3px;
+
+      color: #2f3d35;
+      margin: 10px 0 20px;
+
+      text-shadow: 0 2px 4px rgba(255,255,255,.9);
+
+      animation: rise 1s .4s both;
+    }
+
+    .open-button {
+      background: #fff;
+      border: 2px solid #664614;
+      color: #664614;
+
+      padding: 14px 40px;
+
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+
+      cursor: pointer;
+      border-radius: 6px;
+
+      margin-top: 35px;
+
+      box-shadow: 0 4px 15px rgba(0,0,0,.1);
+
+      animation: pulseBtn 2s infinite;
+    }
+
+    @keyframes pulseBtn {
+      0%, 100% {
+        box-shadow: 0 4px 15px rgba(0,0,0,.1);
+      }
+
+      50% {
+        box-shadow: 0 6px 25px rgba(179,143,77,.3);
+        transform: scale(1.04);
+      }
+    }
+
+    /* CINEMATIC GOLDEN LIGHT SWEEP */
+
+    .opening::after {
+      content: '';
+      position: absolute;
+      inset: -30%;
+
+      pointer-events: none;
+
+      background: linear-gradient(
+        110deg,
+        transparent 35%,
+        rgba(255,235,185,.65) 50%,
+        transparent 65%
+      );
+
+      transform: translateX(-110%);
+      opacity: 0;
+    }
+
+    .opening.closed::after {
+      animation: coverSweep .95s ease both;
+    }
+
+    .opening.closed .open-button {
+      animation: buttonPress .5s ease both;
+    }
+
+    @keyframes coverSweep {
+      0% {
+        opacity: 0;
+        transform: translateX(-90%);
+      }
+
+      35% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateX(90%);
+      }
+    }
+
+    @keyframes buttonPress {
+      0% {
+        transform: scale(1);
+      }
+
+      35% {
+        transform: scale(.92);
+      }
+
+      100% {
+        transform: scale(1.04);
+        opacity: 0;
+      }
+    }
+
+    /* =====================================
+       MUSIC CONTROL
+    ===================================== */
+
+    .audio-control {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+
+      z-index: 10;
+
+      width: 40px;
+      height: 40px;
+
+      border-radius: 50%;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      cursor: pointer;
+
+      background: rgba(255,255,255,.95);
+      border: 1px solid #b38f4d;
+
+      color: #664614;
+      font-size: 16px;
+
+      padding: 0;
+
+      box-shadow: 0 2px 10px rgba(0,0,0,.1);
+    }
+
+    .audio-control[hidden] {
+      display: none;
+    }
+
+    /* =====================================
+       MAIN INVITATION
+    ===================================== */
+
+    body:not(.invitation-open) {
+      overflow: hidden;
+    }
+
+    .invitation {
+      min-height: 100vh;
+
+      padding: 28px 14px 45px;
+
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+
+      background: radial-gradient(
+        ellipse at center,
+        #fffaf4 0%,
+        #eadccd 100%
+      );
+    }
+
+    .paper {
+      position: relative;
+
+      width: min(100%, 690px);
+      min-height: 1100px;
+
+      padding: 42px clamp(20px,6vw,65px) 34px;
+
+      text-align: center;
+      overflow: hidden;
+
+      background:
+        linear-gradient(
+          rgba(255,251,245,.88),
+          rgba(255,251,245,.91)
+        ),
+        url('nikah-theme.jpeg') center/cover fixed;
+
+      border: 1px solid #c6a66f;
+
+      box-shadow: 0 15px 55px rgba(65,22,23,.16);
+    }
+
+    /* DOUBLE GOLDEN BORDER */
+
+    .paper::before,
+    .paper::after {
+      content: '';
+      position: absolute;
+
+      inset: 10px;
+
+      border: 1px solid rgba(177,138,72,.45);
+
+      pointer-events: none;
+    }
+
+    .paper::after {
+      inset: 16px;
+      border-color: rgba(177,138,72,.2);
+    }
+
+    .paper > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .invitation-open .paper {
+      animation: paperArrival 1.25s .12s both;
+    }
+
+    @keyframes paperArrival {
+      from {
+        opacity: .35;
+        transform: translateY(22px) scale(.985);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* =====================================
+       TYPOGRAPHY
+    ===================================== */
+
+    .top-ornament,
+    .bottom-ornament {
+      color: var(--gold);
+      font-size: 24px;
+      letter-spacing: .3em;
+    }
+
+    .bismillah {
+      font-size: clamp(24px,5vw,34px);
+      color: #765126;
+      margin: 10px 0 12px;
+    }
+
+    .intro {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+
+      letter-spacing: 3px;
+      text-transform: uppercase;
+
+      color: #8c7047;
+      margin: 0;
+    }
+
+    .welcome {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      font-weight: 700;
+      font-style: italic;
+
+      margin: 26px 0 0;
+    }
+
+    .event-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-style: normal;
+
+      letter-spacing: 2px;
+      font-size: clamp(22px,5.5vw,32px);
+
+      margin: 6px 0 4px;
+      color: var(--wine);
+    }
+
+    .flourish {
+      font-size: 26px;
+      color: var(--gold);
+      margin: 5px 0;
+    }
+
+    .names {
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+
+      font-size: clamp(32px,9vw,46px);
+      letter-spacing: 1px;
+      line-height: 1.15;
+
+      margin: 6px 0 0;
+
+      color: var(--wine);
+    }
+
+    .names span {
+      display: block;
+
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+
+      font-size: .5em;
+      letter-spacing: 0;
+
+      margin: 4px 0;
+
+      color: var(--gold);
+      -webkit-text-fill-color: var(--gold);
+    }
+
+    .name-part {
+      display: inline-block;
+      font-weight: inherit;
+      color: var(--wine);
+      animation: none;
+    }
+
+    .invite-copy {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+
+      font-size: 15px;
+      letter-spacing: .5px;
+      line-height: 1.6;
+
+      margin: 16px 0 26px;
+
+      color: #674a37;
+    }
+
+    /* =====================================
+       MATCHING LUXURY CEREMONY BOXES
+       NIKAH AND RECEPTION
+    ===================================== */
+
+    .reveal-section {
+      margin: 24px auto 25px;
+      max-width: 420px;
+    }
+
+    .reception.reveal-section {
+      width: 100%;
+      max-width: 420px;
+
+      margin: 22px auto;
+      padding: 22px 16px;
+
+      border: 1px solid #c6a66f;
+      border-radius: 8px;
+
+      background: rgba(255,250,242,.72);
+
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+
+      box-shadow:
+        inset 0 0 0 5px rgba(177,138,72,.08),
+        0 5px 18px rgba(102,70,20,.06);
+    }
+
+    .reception .quote-ornament {
+      margin-bottom: 8px;
+    }
+
+    .reception .event-title {
+      margin: 8px 0;
+    }
+
+    .reception-intro {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+
+      font-size: 14px;
+      line-height: 1.6;
+
+      color: #765126;
+
+      margin: 10px 0 16px;
+    }
+
+    .reception-details {
+      padding: 12px 0;
+      border-top: 1px solid #d9c49e;
+      border-bottom: 1px solid #d9c49e;
+    }
+
+    .reveal-heading,
+    .countdown-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 21px;
+
+      margin: 0 0 3px;
+    }
+
+    .reveal-help {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
+
+      margin: 0 0 12px;
+
+      color: #2f3d35;
+    }
+
+    /* =====================================
+       SCRATCH CARDS
+    ===================================== */
+
+    .scratch-wrap {
+      height: 140px;
+      position: relative;
+
+      border: 1px solid #b18a48;
+      border-radius: 8px;
+
+      overflow: hidden;
+
+      background: #fff8ec;
+    }
+
+    .scratch-message {
+      height: 100%;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      padding: 15px;
+    }
+
+    .details-text {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+
+      line-height: 1.7;
+      color: #111a14;
+
+      margin: 0;
+    }
+
+    .details-text strong {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      color: #664614;
+    }
+
+    #scratchCanvas,
+    #receptionScratchCanvas {
+      position: absolute;
+      inset: 0;
+
+      width: 100%;
+      height: 100%;
+
+      touch-action: none;
+      cursor: crosshair;
+
+      transition: opacity .5s ease;
+    }
+
+    /* =====================================
+       LOCATION BUTTONS
+    ===================================== */
+
+    .location-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 10px;
+
+      width: 100%;
+      margin-top: 18px;
+
+      padding: 14px 16px;
+
+      background: #fff;
+
+      border: 1.5px solid #b38f4d;
+      border-radius: 8px;
+
+      color: #664614;
+      text-decoration: none;
+
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      font-weight: 700;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,.06);
+
+      transition: all .3s cubic-bezier(.25,1,.5,1);
+
+      -webkit-tap-highlight-color: transparent;
+
+      animation: softGlow 4s ease-in-out infinite;
+    }
+
+    .reception .location-box {
+      margin-top: 16px;
+    }
+
+    .location-box .pin {
+      font-size: 18px;
+    }
+
+    .location-box small {
+      display: block;
+
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+
+      letter-spacing: 1.5px;
+      color: #2f3d35;
+
+      margin-top: 3px;
+    }
+
+    .location-box:hover,
+    .location-box:active {
+      background: #664614;
+      border-color: #664614;
+      color: #fff;
+
+      transform: translateY(-3px);
+
+      box-shadow: 0 6px 15px rgba(102,70,20,.25);
+    }
+
+    .location-box:hover small,
+    .location-box:active small {
+      color: #f3e6c8;
+    }
+
+    /* =====================================
+       MARRIAGE QUOTE
+    ===================================== */
+
+    .marriage-quote {
+      max-width: 480px;
+
+      margin: 28px auto 30px;
+      padding: 12px;
+
+      text-align: center;
+
+      color: var(--wine);
+
+      background: rgba(255,250,242,.7);
+
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+
+      border-radius: 8px;
+    }
+
+    .marriage-quote blockquote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 400;
+
+      font-size: clamp(15px,4vw,18px);
+      line-height: 1.8;
+
+      margin: 10px 0;
+    }
+
+    .quote-ornament {
+      color: var(--gold);
+
+      font-size: 19px;
+      letter-spacing: 5px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 12px;
+    }
+
+    .quote-ornament::before,
+    .quote-ornament::after {
+      content: '';
+
+      height: 1px;
+      width: 48px;
+
+      background: var(--gold);
+
+      opacity: .55;
+    }
+
+    /* =====================================
+       COUNTDOWN
+    ===================================== */
+
+    .countdown-section {
+      max-width: 480px;
+      margin: 0 auto 24px;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .countdown div {
+      background: var(--wine);
+      color: #fff5e7;
+
+      padding: 11px 3px 8px;
+
+      border-radius: 5px;
+    }
+
+    .countdown strong {
+      display: block;
+
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px,5vw,30px);
+      font-weight: 400;
+    }
+
+    .countdown span {
+      font-family: Arial, sans-serif;
+      font-size: 9px;
+
+      letter-spacing: .08em;
+      text-transform: uppercase;
+
+      color: #e9d1aa;
+    }
+
+    .countdown strong.tick {
+      animation: tick .35s ease-out;
+    }
+
+    /* =====================================
+       CLOSING SECTION
+    ===================================== */
+
+    .closing {
+      font-size: 18px;
+      font-style: italic;
+
+      margin: 20px 0 8px;
+    }
+
+    .with-love {
+      font-size: 16px;
+      margin: 5px 0;
+    }
+
+    .signature {
+      font-family: 'Great Vibes', cursive;
+      font-size: 54px;
+
+      color: var(--wine);
+
+      margin: 0;
+    }
+
+    .signature span {
+      font-family: 'Playfair Display', serif;
+      font-size: .55em;
+      color: var(--gold);
+    }
+
+    .bottom-ornament {
+      font-size: 20px;
+      margin: 7px 0 12px;
+    }
+
+    /* =====================================
+       ADD TO CALENDAR
+    ===================================== */
+
+    .calendar-button {
+      border: 1px solid var(--wine);
+      background: var(--wine);
+
+      color: #fff7e9;
+
+      padding: 10px 20px;
+      border-radius: 24px;
+
+      cursor: pointer;
+
+      font-size: 14px;
+      letter-spacing: .04em;
+    }
+
+    .calendar-button:hover {
+      background: #762536;
+    }
+
+    .footer-note {
+      font-size: 14px;
+      font-style: italic;
+
+      color: #8b704e;
+
+      margin: 13px 0 0;
+      padding: 12px;
+
+      background: rgba(255,250,242,.7);
+
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+
+      border-radius: 8px;
+    }
+
+    /* =====================================
+       LUXURY ANIMATIONS
+    ===================================== */
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes royalReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(.96);
+        letter-spacing: 5px;
+        filter: blur(5px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+        filter: blur(0);
+      }
+    }
+
+    @keyframes goldShine {
+      0%, 100% {
+        background-position: 100% 50%;
+      }
+
+      50% {
+        background-position: 0% 50%;
+      }
+    }
+
+    @keyframes floatSoft {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    @keyframes softGlow {
+      0%, 100% {
+        box-shadow: 0 2px 8px #66461412;
+      }
+
+      50% {
+        box-shadow: 0 3px 16px #b18a4840;
+      }
+    }
+
+    @keyframes drift {
+      0% {
+        transform: translateY(0);
+        opacity: 0;
+      }
+
+      20%, 80% {
+        opacity: .45;
+      }
+
+      100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+      }
+    }
+
+    @keyframes tick {
+      from {
+        transform: translateY(3px);
+        opacity: .6;
+      }
+
+      to {
+        transform: none;
+        opacity: 1;
+      }
+    }
+
+    /* SCROLL REVEAL */
+
+    .motion-ready .paper > .enter,
+    .motion-ready .scroll-detail {
+      opacity: 0;
+
+      translate: var(--enter-x,0px) 28px;
+
+      transform: none;
+
+      transition:
+        opacity .85s ease,
+        translate 1s cubic-bezier(.2,.75,.2,1);
+
+      transition-delay: var(--delay,0ms);
+    }
+
+    .motion-ready .paper > .enter.visible,
+    .motion-ready .scroll-detail.visible {
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    /* GOLDEN NAME ANIMATION */
+
+    .motion-ready .names.visible {
+      animation:
+        royalReveal 1.6s .18s both,
+        goldShine 7s 1.8s infinite;
+
+      background: linear-gradient(
+        110deg,
+        #541421 25%,
+        #a87936 48%,
+        #541421 72%
+      );
+
+      background-size: 250% 100%;
+
+      background-clip: text;
+      -webkit-background-clip: text;
+
+      color: transparent;
+    }
+
+    .motion-ready .names.visible .name-part {
+      background: inherit;
+
+      background-clip: text;
+      -webkit-background-clip: text;
+
+      color: transparent;
+
+      animation: nameArrival 1.25s .35s both;
+    }
+
+    .motion-ready .names.visible .name-part:last-child {
+      animation-delay: .7s;
+    }
+
+    @keyframes nameArrival {
+      from {
+        opacity: 0;
+        translate: 0 16px;
+        filter: blur(5px);
+      }
+
+      to {
+        opacity: 1;
+        translate: 0 0;
+        filter: blur(0);
+      }
+    }
+
+    /* FLOATING ORNAMENTS */
+
+    .flourish,
+    .top-ornament,
+    .bottom-ornament,
+    .quote-ornament,
+    .pin {
+      animation: floatSoft 4s ease-in-out infinite;
+    }
+
+    /* SIGNATURE REVEAL */
+
+    .motion-ready .signature.visible {
+      animation: signatureArrival 1.4s both;
+    }
+
+    @keyframes signatureArrival {
+      from {
+        clip-path: inset(0 100% 0 0);
+        opacity: .2;
+      }
+
+      to {
+        clip-path: inset(0);
+        opacity: 1;
+      }
+    }
+
+    .parallax-text {
+      position: relative;
+      top: var(--scroll-shift,0px);
+    }
+
+    /* =====================================
+       FLOATING GOLD PARTICLES
+    ===================================== */
+
+    .particles {
+      position: fixed;
+      inset: 0;
+
+      pointer-events: none;
+
+      z-index: 3;
+      overflow: hidden;
+    }
+
+    .particles i {
+      position: absolute;
+      bottom: -10px;
+
+      width: 4px;
+      height: 4px;
+
+      border-radius: 50%;
+
+      background: #b18a48;
+
+      box-shadow: 0 0 7px #e5c47d;
+
+      animation: drift 16s linear infinite;
+    }
+
+    /* =====================================
+       MOBILE RESPONSIVE DESIGN
+    ===================================== */
+
+    @media (max-width: 520px) {
+
+      .invitation {
+        padding: 0;
+      }
+
+      .paper {
+        min-height: 100vh;
+
+        padding: 32px 22px 28px;
+
+        border-left: 0;
+        border-right: 0;
+      }
+
+      .paper::before {
+        inset: 7px;
+      }
+
+      .paper::after {
+        inset: 12px;
+      }
+
+      .bismillah {
+        margin-top: 8px;
+      }
+
+      .welcome {
+        margin-top: 20px;
+      }
+
+      .invite-copy {
+        font-size: 14px;
+      }
+
+      .details-text {
+        font-size: 13px;
+      }
+
+      .location-box {
+        font-size: 12px;
+      }
+
+      .countdown {
+        gap: 5px;
+      }
+
+      .countdown div {
+        padding: 9px 1px 7px;
+      }
+
+      .countdown span {
+        font-size: 8px;
+      }
+
+      .closing {
+        font-size: 16px;
+      }
+
+      .desktop-only {
+        display: none;
+      }
+
+    }
+
+    /* =====================================
+       REDUCED MOTION ACCESSIBILITY
+    ===================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+
+      .motion-ready .paper > .enter,
+      .motion-ready .scroll-detail {
+        opacity: 1;
+        translate: none;
+        transform: none;
+      }
+
+      .particles {
+        display: none;
+      }
+
+      .motion-ready .names.visible,
+      .motion-ready .names.visible .name-part {
+        color: var(--wine);
+        background: none;
+      }
+
+      .parallax-text {
+        top: 0;
+      }
+
+      .opening::after {
+        display: none;
+      }
+
+    }
+
+  </style>
 </head>
+
 <body>
+
+  <!-- BACKGROUND MUSIC -->
+
   <audio id="bgAudio" loop preload="auto" playsinline>
     <source src="song.mp3" type="audio/mpeg">
   </audio>
-  <button class="audio-control" id="audioToggle" aria-label="Turn music on or off" hidden>🔊</button>
 
-  <div class="opening" id="opening" aria-label="Wedding invitation cover">
-    <h1>Farhana <span>&amp;</span> Sufail</h1>
-    <p class="cover-label">Wedding Invitation</p>
-    <button class="open-button" id="openButton">TAP TO OPEN</button>
+  <button
+    class="audio-control"
+    id="audioToggle"
+    aria-label="Turn music on or off"
+    hidden>
+
+    🔊
+
+  </button>
+
+  <!-- OPENING COVER -->
+
+  <div
+    class="opening"
+    id="opening"
+    aria-label="Wedding invitation cover">
+
+    <h1>
+      Farhana <span>&amp;</span> Sufail
+    </h1>
+
+    <p class="cover-label">
+      Wedding Invitation
+    </p>
+
+    <button class="open-button" id="openButton">
+      TAP TO OPEN
+    </button>
+
   </div>
 
-  <main class="invitation" id="invitation" aria-hidden="true">
+  <!-- MAIN INVITATION -->
+
+  <main
+    class="invitation"
+    id="invitation"
+    aria-hidden="true">
+
     <div class="paper">
-      <div class="top-ornament">✦ &nbsp; ✧ &nbsp; ✦</div>
-      <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <p class="intro">With the blessings of Allah</p>
-      <p class="welcome">You are warmly invited to</p>
-      <h2 class="event-title">The Nikah &amp; Reception</h2>
-      <div class="flourish">❧ ❦ ❧</div>
-      <p class="names"><b class="name-part">Farhana</b> <span>&amp;</span> <b class="name-part">Sufail</b></p>
-      <p class="invite-copy">request the pleasure of your company as they begin<br class="desktop-only"> their beautiful journey together.</p>
 
-      <section class="reveal-section">
-        <h2 class="event-title">Nikah Ceremony</h2>
-        <p class="reveal-help">Scratch box below to reveal details</p>
-        <div class="scratch-wrap" id="scratchWrap">
-          <div class="scratch-message">
-            <p class="details-text">
-              <strong>Date:</strong> Sunday, 3 January 2027<br>
-              <strong>Time:</strong> 11:00 AM<br>
-              <strong>At the Groom’s Residence</strong>
-            </p>
-          </div>
-          <canvas id="scratchCanvas" aria-label="Scratch to reveal date, time and venue"></canvas>
-        </div>
+      <div class="top-ornament">
+        ✦ &nbsp; ✧ &nbsp; ✦
+      </div>
 
-        <a class="location-box" href="https://maps.app.goo.gl/613KxV3iFj2VaLFb9?g_st=ic" target="_blank" rel="noopener noreferrer">
-          <span class="pin">📍</span>
-          <span>Tap for Location<small>Open in Google Maps</small></span>
-        </a>
-      </section>
+      <p class="bismillah">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+      </p>
+
+      <p class="intro">
+        With the blessings of Allah
+      </p>
+
+      <p class="welcome">
+        You are warmly invited to
+      </p>
+
+      <h2 class="event-title">
+        The Nikah &amp; Reception
+      </h2>
+
+      <div class="flourish">
+        ❧ ❦ ❧
+      </div>
+
+      <!-- COUPLE NAMES -->
+
+      <p class="names">
+
+        <b class="name-part">Farhana</b>
+
+        <span>&amp;</span>
+
+        <b class="name-part">Sufail</b>
+
+      </p>
+
+      <p class="invite-copy">
+
+        request the pleasure of your company as they begin
+
+        <br class="desktop-only">
+
+        their beautiful journey together.
+
+      </p>
+
+      <!-- =====================================
+           NIKAH CEREMONY - MATCHING LUXURY BOX
+      ===================================== -->
 
       <section class="reception reveal-section">
-  <div class="quote-ornament">❧ ✦ ❧</div>
-  <h2 class="event-title">Wedding Reception</h2>
-  <p class="reception-intro">Join us for an evening of love and celebration.</p>
-  <p class="reveal-help">Scratch box below to reveal details</p>
-  <div class="scratch-wrap"><div class="scratch-message">
-    <p class="details-text"><strong>Date:</strong> Sunday, 3 January 2027<br><strong>Time:</strong> 7:00 PM<br><strong>At the Bride’s Residence</p>
-  </div><canvas id="receptionScratchCanvas" aria-label="Scratch to reveal reception details"></canvas></div>
-  <a class="location-box" href="https://maps.app.goo.gl/ihHvRhbHUMhPxCgu9?g_st=ic" target="_blank" rel="noopener noreferrer"><span class="pin">📍</span><span>Tap for Location<small>Open in Google Maps</small></span></a>
-</section>
 
-      <section class="marriage-quote" aria-label="Marriage quote">
-        <div class="quote-ornament" aria-hidden="true">❧ ✦ ❧</div>
-        <blockquote>“Marriage is not just the union of two hearts, but the beginning of a beautiful journey together towards Jannah, guided by faith, strengthened by love, and blessed by Allah.”</blockquote>
-        <div class="quote-ornament" aria-hidden="true">❧ ✦ ❧</div>
+        <div class="quote-ornament">
+          ❧ ✦ ❧
+        </div>
+
+        <h2 class="event-title">
+          Nikah Ceremony
+        </h2>
+
+        <p class="reception-intro">
+          Join us as we begin our blessed journey together.
+        </p>
+
+        <p class="reveal-help">
+          Scratch box below to reveal details
+        </p>
+
+        <div class="scratch-wrap" id="scratchWrap">
+
+          <div class="scratch-message">
+
+            <p class="details-text">
+
+              <strong>Date:</strong>
+              Sunday, 3 January 2027
+
+              <br>
+
+              <strong>Time:</strong>
+              11:00 AM
+
+              <br>
+
+              <strong>
+                At the Groom’s Residence
+              </strong>
+
+            </p>
+
+          </div>
+
+          <canvas
+            id="scratchCanvas"
+            aria-label="Scratch to reveal date, time and venue">
+          </canvas>
+
+        </div>
+
+        <a
+          class="location-box"
+          href="https://maps.app.goo.gl/613KxV3iFj2VaLFb9?g_st=ic"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          <span class="pin">
+            📍
+          </span>
+
+          <span>
+
+            Tap for Location
+
+            <small>
+              Open in Google Maps
+            </small>
+
+          </span>
+
+        </a>
+
       </section>
+
+      <!-- =====================================
+            RECEPTION - MATCHING LUXURY BOX
+      ===================================== -->
+
+      <section class="reception reveal-section">
+
+        <div class="quote-ornament">
+          ❧ ✦ ❧
+        </div>
+
+        <h2 class="event-title">
+             Reception
+        </h2>
+
+        <p class="reception-intro">
+          Join us for an evening of love and celebration.
+        </p>
+
+        <p class="reveal-help">
+          Scratch box below to reveal details
+        </p>
+
+        <div class="scratch-wrap">
+
+          <div class="scratch-message">
+
+            <p class="details-text">
+
+              <strong>Date:</strong>
+              Sunday, 3 January 2027
+
+              <br>
+
+              <strong>Time:</strong>
+              7:00 PM
+
+              <br>
+
+              <strong>
+                At the Bride’s Residence
+              </strong>
+
+            </p>
+
+          </div>
+
+          <canvas
+            id="receptionScratchCanvas"
+            aria-label="Scratch to reveal reception details">
+          </canvas>
+
+        </div>
+
+        <a
+          class="location-box"
+          href="https://maps.app.goo.gl/ihHvRhbHUMhPxCgu9?g_st=ic"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          <span class="pin">
+            📍
+          </span>
+
+          <span>
+
+            Tap for Location
+
+            <small>
+              Open in Google Maps
+            </small>
+
+          </span>
+
+        </a>
+
+      </section>
+
+      <!-- MARRIAGE QUOTE -->
+
+      <section
+        class="marriage-quote"
+        aria-label="Marriage quote">
+
+        <div class="quote-ornament" aria-hidden="true">
+          ❧ ✦ ❧
+        </div>
+
+        <blockquote>
+
+          “Marriage is not just the union of two hearts,
+          but the beginning of a beautiful journey together
+          towards Jannah, guided by faith, strengthened by love,
+          and blessed by Allah.”
+
+        </blockquote>
+
+        <div class="quote-ornament" aria-hidden="true">
+          ❧ ✦ ❧
+        </div>
+
+      </section>
+
+      <!-- COUNTDOWN -->
 
       <section class="countdown-section">
-        <p class="countdown-title">Counting down to our special day</p>
+
+        <p class="countdown-title">
+          Counting down to our special day
+        </p>
+
         <div class="countdown" aria-live="polite">
-          <div><strong id="days">00</strong><span>Days</span></div>
-          <div><strong id="hours">00</strong><span>Hours</span></div>
-          <div><strong id="minutes">00</strong><span>Minutes</span></div>
-          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+
+          <div>
+            <strong id="days">00</strong>
+            <span>Days</span>
+          </div>
+
+          <div>
+            <strong id="hours">00</strong>
+            <span>Hours</span>
+          </div>
+
+          <div>
+            <strong id="minutes">00</strong>
+            <span>Minutes</span>
+          </div>
+
+          <div>
+            <strong id="seconds">00</strong>
+            <span>Seconds</span>
+          </div>
+
         </div>
+
       </section>
 
-      <p class="closing">Your presence and duas will make our day even more special.</p>
-      <p class="with-love">With love and joy</p>
-      <p class="signature">Farhana <span>&amp;</span> Sufail</p>
-      <div class="bottom-ornament">❦ &nbsp; ✧ &nbsp; ❦</div>
-      <button class="calendar-button" id="calendarButton">＋ Add both events to calendar</button>
-      <p class="footer-note">May Allah bless this union with love, mercy and happiness.</p>
+      <!-- CLOSING MESSAGE -->
+
+      <p class="closing">
+
+        Your presence and duas will make our day
+        even more special.
+
+      </p>
+
+      <p class="with-love">
+        With love and joy
+      </p>
+
+      <p class="signature">
+
+        Farhana <span>&amp;</span> Sufail
+
+      </p>
+
+      <div class="bottom-ornament">
+        ❦ &nbsp; ✧ &nbsp; ❦
+      </div>
+
+      <!-- ADD BOTH EVENTS TO CALENDAR -->
+
+      <button class="calendar-button" id="calendarButton">
+
+        ＋ Add both events to calendar
+
+      </button>
+
+      <p class="footer-note">
+
+        May Allah bless this union with love,
+        mercy and happiness.
+
+      </p>
+
     </div>
+
   </main>
+
+  <!-- GOLDEN PARTICLES -->
+
   <div class="particles" aria-hidden="true"></div>
+
   <script>
-const openButton = document.getElementById('openButton');
-const opening = document.getElementById('opening');
-const invitation = document.getElementById('invitation');
-const bgAudio = document.getElementById('bgAudio');
-const audioToggle = document.getElementById('audioToggle');
-openButton.addEventListener('click', () => {
-  // Start the song (browsers allow this because it follows a tap)
-  audioToggle.hidden = false;
-  bgAudio.play().then(() => { audioToggle.textContent = '🔊'; }).catch(() => { audioToggle.textContent = '🔇'; });
-  openButton.disabled = true;
-  window.scrollTo(0,0);
-  document.body.classList.add('invitation-open');
-  opening.classList.add('closed');
-  startMotion();
-  invitation.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'auto';
-  setTimeout(() => opening.remove(), 1200);
-});
 
-// Music on/off button
-audioToggle.addEventListener('click', () => {
-  if (bgAudio.paused) { bgAudio.play().then(() => { audioToggle.textContent = '🔊'; }).catch(error => { audioToggle.textContent = '🔇'; console.error('Music playback failed:', error); }); }
-  else { bgAudio.pause(); audioToggle.textContent = '🔇'; }
-});
+    /* =====================================
+       OPEN INVITATION
+    ===================================== */
+
+    const openButton =
+      document.getElementById('openButton');
+
+    const opening =
+      document.getElementById('opening');
+
+    const invitation =
+      document.getElementById('invitation');
+
+    const bgAudio =
+      document.getElementById('bgAudio');
+
+    const audioToggle =
+      document.getElementById('audioToggle');
 
 
-function startMotion(){
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
-  const elements=[...document.querySelectorAll('.paper > *')];
-  const details=[...document.querySelectorAll('.reveal-section > .event-title, .reveal-section > .reveal-help, .reveal-section > .scratch-wrap, .reveal-section > .location-box, .reception-intro, .marriage-quote blockquote, .countdown-title, .countdown')];
-  elements.forEach((el,i)=>{el.classList.add('enter');el.style.setProperty('--delay',i<8?`${Math.min(i*85,595)}ms`:'0ms');});
-  details.forEach((el,i)=>{el.classList.add('scroll-detail');el.style.setProperty('--enter-x',el.matches('.event-title')?(i%2?'22px':'-22px'):'0px');});
-  document.body.classList.add('motion-ready');
-  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
-    if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
-  }),{threshold:0.12});
-  [...elements,...details].forEach(el=>observer.observe(el));
-  const moving=[...document.querySelectorAll('.welcome,.invite-copy,.reception-intro,.marriage-quote blockquote,.closing')];
-  moving.forEach(el=>el.classList.add('parallax-text'));
-  let queued=false;
-  function moveText(){queued=false;const h=window.innerHeight;moving.forEach(el=>{const r=el.getBoundingClientRect();if(r.bottom>0&&r.top<h){const shift=Math.max(-7,Math.min(7,(r.top+r.height/2-h/2)*.025));el.style.setProperty('--scroll-shift',shift.toFixed(2)+'px');}});}
-  window.addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(moveText);}},{passive:true});
-  moveText();
-  const particles=document.querySelector('.particles');
-  for(let i=0;i<15;i++){const dot=document.createElement('i');dot.style.left=(i*37%100)+'%';dot.style.animationDelay=-(i*2.3)+'s';dot.style.animationDuration=(14+i%7)+'s';particles.appendChild(dot);}
-}
-function setCount(id,value){const el=document.getElementById(id);const next=String(value).padStart(2,'0');if(el.textContent!==next){el.textContent=next;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick');}}
+    openButton.addEventListener('click', () => {
 
-// Countdown to 3 January 2027, 11:00 AM (India Standard Time).
-const eventDate = new Date('2027-01-03T11:00:00+05:30').getTime();
-function updateCountdown() {
-  let remaining = Math.max(0, eventDate - Date.now());
-  const days = Math.floor(remaining / 86400000); remaining %= 86400000;
-  const hours = Math.floor(remaining / 3600000); remaining %= 3600000;
-  const minutes = Math.floor(remaining / 60000); remaining %= 60000;
-  const seconds = Math.floor(remaining / 1000);
-  setCount('days', days);
-  setCount('hours', hours);
-  setCount('minutes', minutes);
-  setCount('seconds', seconds);
-}
-updateCountdown(); setInterval(updateCountdown, 1000);
+      audioToggle.hidden = false;
 
-// Scratch-card canvas: works with mouse, touch and stylus.
-function initScratch(canvas) {
-const ctx = canvas.getContext('2d', { willReadFrequently: true });
-let drawing = false, scratched = false;
-function setupScratch() {
-  const rect = canvas.getBoundingClientRect();
-  const dpr = Math.max(1, window.devicePixelRatio || 1);
-  canvas.width = Math.round(rect.width * dpr); canvas.height = Math.round(rect.height * dpr);
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  ctx.globalCompositeOperation = 'source-over';
-  const gradient = ctx.createLinearGradient(0, 0, rect.width, rect.height);
-  gradient.addColorStop(0, '#762638'); gradient.addColorStop(1, '#4b101c');
-  ctx.fillStyle = gradient; ctx.fillRect(0, 0, rect.width, rect.height);
-  ctx.fillStyle = '#f2dfbd'; ctx.textAlign = 'center';
-  ctx.font = 'bold 11px Montserrat, sans-serif'; ctx.fillText('SCRATCH TO REVEAL DETAILS', rect.width / 2, rect.height / 2 + 4);
-  ctx.globalCompositeOperation = 'destination-out';
-}
-function pointFromEvent(event) {
-  const rect = canvas.getBoundingClientRect();
-  return { x: event.clientX - rect.left, y: event.clientY - rect.top };
-}
-function scratch(event) {
-  if (!drawing || scratched) return;
-  const p = pointFromEvent(event);
-  ctx.beginPath(); ctx.arc(p.x, p.y, 19, 0, Math.PI * 2); ctx.fill();
-  if (!scratched) {
-    const pixels = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
-    let transparent = 0;
-    for (let i = 3; i < pixels.length; i += 4) if (pixels[i] < 40) transparent++;
-    if (transparent / (pixels.length / 4) > 0.42) { scratched = true; canvas.style.opacity = '0'; canvas.style.pointerEvents = 'none'; }
-  }
-}
-canvas.addEventListener('pointerdown', e => { drawing = true; canvas.setPointerCapture(e.pointerId); scratch(e); });
-canvas.addEventListener('pointermove', scratch);
-canvas.addEventListener('pointerup', () => drawing = false);
-canvas.addEventListener('pointercancel', () => drawing = false);
-setupScratch();
-if (document.fonts) document.fonts.ready.then(() => { if (!scratched) setupScratch(); });
-window.addEventListener('resize', () => { if (!scratched) setupScratch(); });
-}
-initScratch(document.getElementById('scratchCanvas'));
-initScratch(document.getElementById('receptionScratchCanvas'));
+      bgAudio.play()
+        .then(() => {
+          audioToggle.textContent = '🔊';
+        })
+        .catch(() => {
+          audioToggle.textContent = '🔇';
+        });
 
-// Download a calendar invitation (.ics) without requiring a backend.
-document.getElementById('calendarButton').addEventListener('click', () => {
-  const ics = [
-    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Farhana and Sufail//Nikah Invitation//EN','CALSCALE:GREGORIAN',
-    'BEGIN:VEVENT','UID:farhana-sufail-nikah-20270103@example.com','DTSTAMP:20261210T000000Z',
-    'DTSTART:20270103T053000Z','DTEND:20270103T063000Z','SUMMARY:Nikah Ceremony - Farhana & Sufail',
-    'LOCATION:Groom’s Residence','DESCRIPTION:You are warmly invited to the Nikah ceremony of Farhana and Sufail.',
-    'END:VEVENT',
-    'BEGIN:VEVENT','UID:farhana-sufail-reception-20270103@example.com','DTSTAMP:20261210T000000Z',
-    'DTSTART:20270103T133000Z','SUMMARY:Wedding Reception - Farhana & Sufail',
-    "LOCATION:FARHANA'S",'URL:https://maps.app.goo.gl/ihHvRhbHUMhPxCgu9?g_st=ic','END:VEVENT','END:VCALENDAR'
-  ].join('\r\n');
-  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob); const a = document.createElement('a');
-  a.href = url; a.download = 'Farhana-and-Sufail-Wedding.ics'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
-});
+      openButton.disabled = true;
+
+      window.scrollTo(0,0);
+
+      document.body.classList.add('invitation-open');
+
+      opening.classList.add('closed');
+
+      startMotion();
+
+      invitation.setAttribute('aria-hidden', 'false');
+
+      document.body.style.overflow = 'auto';
+
+      setTimeout(() => {
+        opening.remove();
+      }, 1200);
+
+    });
+
+
+    /* =====================================
+       MUSIC ON / OFF
+    ===================================== */
+
+    audioToggle.addEventListener('click', () => {
+
+      if (bgAudio.paused) {
+
+        bgAudio.play()
+          .then(() => {
+            audioToggle.textContent = '🔊';
+          })
+          .catch(error => {
+
+            audioToggle.textContent = '🔇';
+
+            console.error(
+              'Music playback failed:',
+              error
+            );
+
+          });
+
+      } else {
+
+        bgAudio.pause();
+
+        audioToggle.textContent = '🔇';
+
+      }
+
+    });
+
+
+    /* =====================================
+       LUXURY SCROLL ANIMATIONS
+    ===================================== */
+
+    function startMotion() {
+
+      if (
+        window.matchMedia(
+          '(prefers-reduced-motion: reduce)'
+        ).matches ||
+        !('IntersectionObserver' in window)
+      ) {
+        return;
+      }
+
+      const elements = [
+        ...document.querySelectorAll('.paper > *')
+      ];
+
+      const details = [
+        ...document.querySelectorAll(
+          '.reveal-section > .event-title, ' +
+          '.reveal-section > .reveal-help, ' +
+          '.reveal-section > .scratch-wrap, ' +
+          '.reveal-section > .location-box, ' +
+          '.reception-intro, ' +
+          '.marriage-quote blockquote, ' +
+          '.countdown-title, ' +
+          '.countdown'
+        )
+      ];
+
+      elements.forEach((el,i) => {
+
+        el.classList.add('enter');
+
+        el.style.setProperty(
+          '--delay',
+          i < 8
+            ? `${Math.min(i * 85,595)}ms`
+            : '0ms'
+        );
+
+      });
+
+      details.forEach((el,i) => {
+
+        el.classList.add('scroll-detail');
+
+        el.style.setProperty(
+          '--enter-x',
+          el.matches('.event-title')
+            ? (i % 2 ? '22px' : '-22px')
+            : '0px'
+        );
+
+      });
+
+      document.body.classList.add('motion-ready');
+
+      const observer = new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add('visible');
+
+              observer.unobserve(entry.target);
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+      [...elements,...details].forEach(el => {
+
+        observer.observe(el);
+
+      });
+
+
+      /* SUBTLE PARALLAX TEXT */
+
+      const moving = [
+        ...document.querySelectorAll(
+          '.welcome, ' +
+          '.invite-copy, ' +
+          '.reception-intro, ' +
+          '.marriage-quote blockquote, ' +
+          '.closing'
+        )
+      ];
+
+      moving.forEach(el => {
+
+        el.classList.add('parallax-text');
+
+      });
+
+      let queued = false;
+
+      function moveText() {
+
+        queued = false;
+
+        const h = window.innerHeight;
+
+        moving.forEach(el => {
+
+          const r = el.getBoundingClientRect();
+
+          if (r.bottom > 0 && r.top < h) {
+
+            const shift = Math.max(
+              -7,
+              Math.min(
+                7,
+                (r.top + r.height / 2 - h / 2) * .025
+              )
+            );
+
+            el.style.setProperty(
+              '--scroll-shift',
+              shift.toFixed(2) + 'px'
+            );
+
+          }
+
+        });
+
+      }
+
+      window.addEventListener(
+        'scroll',
+        () => {
+
+          if (!queued) {
+
+            queued = true;
+
+            requestAnimationFrame(moveText);
+
+          }
+
+        },
+        {
+          passive: true
+        }
+      );
+
+      moveText();
+
+
+      /* FLOATING GOLDEN PARTICLES */
+
+      const particles =
+        document.querySelector('.particles');
+
+      for (let i = 0; i < 15; i++) {
+
+        const dot = document.createElement('i');
+
+        dot.style.left =
+          (i * 37 % 100) + '%';
+
+        dot.style.animationDelay =
+          -(i * 2.3) + 's';
+
+        dot.style.animationDuration =
+          (14 + i % 7) + 's';
+
+        particles.appendChild(dot);
+
+      }
+
+    }
+
+
+    /* =====================================
+       ANIMATED COUNTDOWN
+    ===================================== */
+
+    function setCount(id,value) {
+
+      const el = document.getElementById(id);
+
+      const next = String(value).padStart(2,'0');
+
+      if (el.textContent !== next) {
+
+        el.textContent = next;
+
+        el.classList.remove('tick');
+
+        void el.offsetWidth;
+
+        el.classList.add('tick');
+
+      }
+
+    }
+
+    // 3 January 2027, 11:00 AM Indian Standard Time
+
+    const eventDate = new Date(
+      '2027-01-03T11:00:00+05:30'
+    ).getTime();
+
+    function updateCountdown() {
+
+      let remaining = Math.max(
+        0,
+        eventDate - Date.now()
+      );
+
+      const days = Math.floor(
+        remaining / 86400000
+      );
+
+      remaining %= 86400000;
+
+      const hours = Math.floor(
+        remaining / 3600000
+      );
+
+      remaining %= 3600000;
+
+      const minutes = Math.floor(
+        remaining / 60000
+      );
+
+      remaining %= 60000;
+
+      const seconds = Math.floor(
+        remaining / 1000
+      );
+
+      setCount('days',days);
+      setCount('hours',hours);
+      setCount('minutes',minutes);
+      setCount('seconds',seconds);
+
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown,1000);
+
+
+    /* =====================================
+       SCRATCH CARD FUNCTIONALITY
+       NIKAH AND RECEPTION
+    ===================================== */
+
+    function initScratch(canvas) {
+
+      const ctx = canvas.getContext(
+        '2d',
+        {
+          willReadFrequently: true
+        }
+      );
+
+      let drawing = false;
+      let scratched = false;
+
+      function setupScratch() {
+
+        const rect = canvas.getBoundingClientRect();
+
+        const dpr = Math.max(
+          1,
+          window.devicePixelRatio || 1
+        );
+
+        canvas.width = Math.round(
+          rect.width * dpr
+        );
+
+        canvas.height = Math.round(
+          rect.height * dpr
+        );
+
+        ctx.setTransform(
+          dpr,0,0,dpr,0,0
+        );
+
+        ctx.globalCompositeOperation = 'source-over';
+
+        const gradient = ctx.createLinearGradient(
+          0,
+          0,
+          rect.width,
+          rect.height
+        );
+
+        gradient.addColorStop(0,'#762638');
+        gradient.addColorStop(1,'#4b101c');
+
+        ctx.fillStyle = gradient;
+
+        ctx.fillRect(
+          0,
+          0,
+          rect.width,
+          rect.height
+        );
+
+        ctx.fillStyle = '#f2dfbd';
+
+        ctx.textAlign = 'center';
+
+        ctx.font = 'bold 11px Montserrat, sans-serif';
+
+        ctx.fillText(
+          'SCRATCH TO REVEAL DETAILS',
+          rect.width / 2,
+          rect.height / 2 + 4
+        );
+
+        ctx.globalCompositeOperation = 'destination-out';
+
+      }
+
+
+      function pointFromEvent(event) {
+
+        const rect = canvas.getBoundingClientRect();
+
+        return {
+
+          x: event.clientX - rect.left,
+
+          y: event.clientY - rect.top
+
+        };
+
+      }
+
+
+      function scratch(event) {
+
+        if (!drawing || scratched) {
+          return;
+        }
+
+        const p = pointFromEvent(event);
+
+        ctx.beginPath();
+
+        ctx.arc(
+          p.x,
+          p.y,
+          19,
+          0,
+          Math.PI * 2
+        );
+
+        ctx.fill();
+
+        if (!scratched) {
+
+          const pixels = ctx.getImageData(
+            0,
+            0,
+            canvas.width,
+            canvas.height
+          ).data;
+
+          let transparent = 0;
+
+          for (
+            let i = 3;
+            i < pixels.length;
+            i += 4
+          ) {
+
+            if (pixels[i] < 40) {
+
+              transparent++;
+
+            }
+
+          }
+
+          if (
+            transparent / (pixels.length / 4) > 0.42
+          ) {
+
+            scratched = true;
+
+            canvas.style.opacity = '0';
+
+            canvas.style.pointerEvents = 'none';
+
+          }
+
+        }
+
+      }
+
+
+      canvas.addEventListener('pointerdown', e => {
+
+        drawing = true;
+
+        canvas.setPointerCapture(e.pointerId);
+
+        scratch(e);
+
+      });
+
+
+      canvas.addEventListener(
+        'pointermove',
+        scratch
+      );
+
+
+      canvas.addEventListener('pointerup', () => {
+
+        drawing = false;
+
+      });
+
+
+      canvas.addEventListener('pointercancel', () => {
+
+        drawing = false;
+
+      });
+
+
+      setupScratch();
+
+
+      if (document.fonts) {
+
+        document.fonts.ready.then(() => {
+
+          if (!scratched && !drawing) {
+
+            setupScratch();
+
+          }
+
+        });
+
+      }
+
+
+      window.addEventListener('resize', () => {
+
+        if (!scratched && !drawing) {
+
+          setupScratch();
+
+        }
+
+      });
+
+    }
+
+
+    // Initialize Nikah scratch card
+
+    initScratch(
+      document.getElementById('scratchCanvas')
+    );
+
+
+    // Initialize Reception scratch card
+
+    initScratch(
+      document.getElementById('receptionScratchCanvas')
+    );
+
+
+    /* =====================================
+       ADD BOTH EVENTS TO CALENDAR
+    ===================================== */
+
+    document.getElementById('calendarButton')
+      .addEventListener('click', () => {
+
+        const stamp = new Date()
+          .toISOString()
+          .replace(/[-:]/g,'')
+          .replace(/\.\d{3}Z$/,'Z');
+
+        const ics = [
+
+          'BEGIN:VCALENDAR',
+
+          'VERSION:2.0',
+
+          'PRODID:-//Farhana and Sufail//Nikah Invitation//EN',
+
+          'CALSCALE:GREGORIAN',
+
+          /* NIKAH CEREMONY */
+
+          'BEGIN:VEVENT',
+
+          'UID:farhana-sufail-nikah-20270103@example.com',
+
+          'DTSTAMP:' + stamp,
+
+          'DTSTART:20270103T053000Z',
+
+          'DTEND:20270103T063000Z',
+
+          'SUMMARY:Nikah Ceremony - Farhana & Sufail',
+
+          'LOCATION:Groom’s Residence',
+
+          'DESCRIPTION:You are warmly invited to the Nikah ceremony of Farhana and Sufail.',
+
+          'URL:https://maps.app.goo.gl/613KxV3iFj2VaLFb9?g_st=ic',
+
+          'END:VEVENT',
+
+          /*  RECEPTION */
+
+          'BEGIN:VEVENT',
+
+          'UID:farhana-sufail-reception-20270103@example.com',
+
+          'DTSTAMP:' + stamp,
+
+          'DTSTART:20270103T133000Z',
+
+          'SUMMARY:Wedding Reception - Farhana & Sufail',
+
+          "LOCATION:FARHANA'S",
+
+          'URL:https://maps.app.goo.gl/ihHvRhbHUMhPxCgu9?g_st=ic',
+
+          'END:VEVENT',
+
+          'END:VCALENDAR',
+
+          ''
+
+        ].join('\r\n');
+
+
+        const blob = new Blob(
+          [ics],
+          {
+            type: 'text/calendar;charset=utf-8'
+          }
+        );
+
+
+        const url = URL.createObjectURL(blob);
+
+        const a = document.createElement('a');
+
+        a.href = url;
+
+        a.download = 'Farhana-and-Sufail-Wedding.ics';
+
+        document.body.appendChild(a);
+
+        a.click();
+
+        a.remove();
+
+        setTimeout(() => {
+
+          URL.revokeObjectURL(url);
+
+        },60000);
+
+      });
+
   </script>
+
 </body>
 </html>

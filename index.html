@@ -938,57 +938,42 @@
       translate: 0 0;
     }
 
-    /* GOLDEN NAME ANIMATION */
+    //* NAME ANIMATION WITHOUT GOLDEN SHINE */
 
-    .motion-ready .names.visible {
-      animation:
-        royalReveal 1.6s .18s both,
-        goldShine 7s 1.8s infinite;
+.motion-ready .names.visible {
+  animation: royalReveal 1.6s .18s both;
 
-      background: linear-gradient(
-        110deg,
-        #541421 25%,
-        #a87936 48%,
-        #541421 72%
-      );
+  background: none;
+  color: #541421;
+  -webkit-text-fill-color: #541421;
+}
 
-      background-size: 250% 100%;
+.motion-ready .names.visible .name-part {
+  background: none;
 
-      background-clip: text;
-      -webkit-background-clip: text;
+  color: #541421;
+  -webkit-text-fill-color: #541421;
 
-      color: transparent;
-    }
+  animation: nameArrival 1.25s .35s both;
+}
 
-    .motion-ready .names.visible .name-part {
-      background: inherit;
+.motion-ready .names.visible .name-part:last-child {
+  animation-delay: .7s;
+}
 
-      background-clip: text;
-      -webkit-background-clip: text;
+@keyframes nameArrival {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+    filter: blur(5px);
+  }
 
-      color: transparent;
-
-      animation: nameArrival 1.25s .35s both;
-    }
-
-    .motion-ready .names.visible .name-part:last-child {
-      animation-delay: .7s;
-    }
-
-    @keyframes nameArrival {
-      from {
-        opacity: 0;
-        translate: 0 16px;
-        filter: blur(5px);
-      }
-
-      to {
-        opacity: 1;
-        translate: 0 0;
-        filter: blur(0);
-      }
-    }
-
+  to {
+    opacity: 1;
+    translate: 0 0;
+    filter: blur(0);
+  }
+}
     /* FLOATING ORNAMENTS */
 
     .flourish,
